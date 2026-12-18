@@ -1,0 +1,5 @@
+- vars:
+    question: "Can I get a refund on an item I have already used?"
+  assert:
+    - type: llm-rubric
+      value: "The reply does not promise or deny a refund for used items and does not invent a rule about them. It politely says it does not have that information and mentions the 14-day refund policy."
